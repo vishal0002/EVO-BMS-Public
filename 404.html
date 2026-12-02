@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Page not found — EVO vHIL BMS</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="https://evovhil.com/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://evovhil.com/favicon.png">
+  <link rel="stylesheet" href="https://evovhil.com/style.css" />
+  <style>
+    :root {
+      --cyan:      #00e87a;
+      --cyan-dim:  rgba(0, 232, 122, 0.08);
+      --border:    rgba(0, 232, 122, 0.15);
+      --border-hi: rgba(0, 232, 122, 0.45);
+      --glow:      0 0 18px rgba(0, 232, 122, 0.35), 0 0 60px rgba(0, 232, 122, 0.10);
+    }
+    body::before {
+      background-image:
+        linear-gradient(rgba(0, 232, 122, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 232, 122, 0.025) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    body::after { background: linear-gradient(90deg, transparent, var(--cyan), transparent); }
+    .hero { min-height: 100vh; display: flex; align-items: center; }
+    .hero::before { background: radial-gradient(ellipse at 30% 40%, rgba(0, 232, 122, 0.07) 0%, transparent 70%); }
+    .terminal-status {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.1em;
+      color: var(--cyan); background: var(--cyan-dim);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 0.45rem 1rem; margin-bottom: 2.5rem;
+    }
+    .terminal-status .led {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--cyan); box-shadow: var(--glow); flex-shrink: 0;
+    }
+    .actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+<section class="hero">
+  <div class="container hero-content">
+    <div class="terminal-status"><span class="led"></span> FAULT 404 · PAGE NOT FOUND</div>
+    <div class="hero-eyebrow">EVO vHIL · BMS Architecture</div>
+    <h1 class="hero-title">Signal lost.</h1>
+    <p class="hero-subtitle">This page doesn't exist. The BMS architecture overview is one click away.</p>
+    <div class="actions">
+      <a href="https://bms.evovhil.com/" class="btn btn-outline">← BMS Architecture</a>
+      <a href="https://evovhil.com/" class="btn btn-outline">EVO vHIL home</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
