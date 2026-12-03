@@ -4,6 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080c14" />
+  <meta name="color-scheme" content="dark" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <title>BMS Architecture — EVO vHIL</title>
@@ -16,17 +18,26 @@
   <meta property="og:description" content="Safety-critical BMS architecture — energy control, fault detection, and state orchestration. ISO 26262 informed design." />
   <meta property="og:url" content="https://bms.evovhil.com/" />
   <meta property="og:type" content="article" />
-  <meta property="og:image" content="https://evovhil.com/og.png" />
+  <meta property="og:image" content="https://bms.evovhil.com/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="EVO vHIL" />
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://evovhil.com/og.png">
+  <meta name="twitter:title" content="BMS Architecture — EVO vHIL">
+  <meta name="twitter:description" content="Safety-critical BMS architecture — energy control, fault detection, and state orchestration.">
+  <meta name="twitter:image" content="https://bms.evovhil.com/og.png">
 
   <link rel="canonical" href="https://bms.evovhil.com/" />
   <link rel="icon" href="https://evovhil.com/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="https://evovhil.com/favicon.png">
   <link rel="apple-touch-icon" href="https://evovhil.com/apple-touch-icon.png">
 
-  <link rel="preload" href="https://evovhil.com/style.css" as="style">
-  <link rel="stylesheet" href="https://evovhil.com/style.css" />
+  <link rel="preload" href="/fonts/rajdhani-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/source-serif-4-300.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/source-serif-4-italic-300.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/rajdhani-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/ibm-plex-mono-500.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/style.css" />
 
   <style>
     /* ── GREEN ACCENT OVERRIDE ──────────────────────────── */
@@ -371,19 +382,21 @@ goatcounter.path = function(p) {
 };
 </script>
 <script data-goatcounter="https://evo-vhil.goatcounter.com/count" 
-        async src="//gc.zgo.at/count.js"></script>
+        async src="https://gc.zgo.at/count.js"></script>
+  <script src="/evo.js" defer></script>
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="scanline"></div>
 
 <!-- ── DOCUMENT HEADER (doc metadata) ── -->
 <div class="doc-header">
   <div class="doc-header-inner">
     <div class="doc-id-block">
-      <div class="doc-logo">
+      <a href="https://evovhil.com/" class="doc-logo" aria-label="EVO vHIL home">
         <span class="dot"></span> EVO vHIL
-      </div>
+      </a>
       <div class="doc-sep"></div>
       
     </div>
@@ -398,6 +411,7 @@ goatcounter.path = function(p) {
   </div>
 </div>
 
+<main id="main">
 <!-- ── HERO ── -->
 <section class="hero">
   <div class="container hero-content">
@@ -646,6 +660,8 @@ goatcounter.path = function(p) {
 </section>
 
 
+</main>
+
 <!-- ── MINIMAL FOOTER — no nav links ── -->
 <div class="page-footer">
   <div class="page-footer-inner">
@@ -657,6 +673,14 @@ goatcounter.path = function(p) {
     <div style="margin-top:2rem; opacity:0.8; font-family:var(--mono); font-size:0.8rem;">
   Explore full virtual validation platform → <a href="https://evovhil.com" style="color:var(--cyan)">EVO vHIL</a>
 </div>
+  </div>
+  <div class="evo-family" role="navigation" aria-label="EVO sites">
+    <span class="evo-family-label">EVO family</span>
+    <a href="https://evovhil.com/">EVO vHIL</a>
+    <a href="https://bms.evovhil.com/" aria-current="page">BMS</a>
+    <a href="https://nxfs.evovhil.com/">NXFS</a>
+    <a href="https://vishal.evovhil.com/">Vishal Bagade</a>
+    <span class="evo-family-copy">&copy; 2026 Vishal Bagade</span>
   </div>
 </div>
 

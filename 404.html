@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080c14" />
+  <meta name="color-scheme" content="dark" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Page not found — EVO vHIL BMS</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="https://evovhil.com/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="https://evovhil.com/favicon.png">
-  <link rel="stylesheet" href="https://evovhil.com/style.css" />
+  <link rel="preload" href="/fonts/rajdhani-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/source-serif-4-300.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/style.css" />
   <style>
     :root {
       --cyan:      #00e87a;
@@ -41,6 +45,7 @@
   </style>
 </head>
 <body>
+<main id="main">
 <section class="hero">
   <div class="container hero-content">
     <div class="terminal-status"><span class="led"></span> FAULT 404 · PAGE NOT FOUND</div>
@@ -53,5 +58,16 @@
     </div>
   </div>
 </section>
+</main>
+<footer>
+  <div class="evo-family" role="navigation" aria-label="EVO sites">
+    <span class="evo-family-label">EVO family</span>
+    <a href="https://evovhil.com/">EVO vHIL</a>
+    <a href="https://bms.evovhil.com/" aria-current="page">BMS</a>
+    <a href="https://nxfs.evovhil.com/">NXFS</a>
+    <a href="https://vishal.evovhil.com/">Vishal Bagade</a>
+    <span class="evo-family-copy">&copy; 2026 Vishal Bagade</span>
+  </div>
+</footer>
 </body>
 </html>
